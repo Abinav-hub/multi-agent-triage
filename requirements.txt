@@ -1,0 +1,44 @@
+# Core orchestration
+langgraph>=0.2.0
+langchain-core>=0.2.0
+
+# Schema enforcement
+pydantic>=2.0.0
+
+# ML & explainability
+scikit-learn>=1.4.0
+numpy>=1.26.0
+scipy>=1.13.0
+shap>=0.45.0
+joblib>=1.4.0
+
+# API key loading from .env file
+python-dotenv>=1.0.0
+
+# LLM — Anthropic SDK + LangChain integration layer
+# Both are required: anthropic is the transport, langchain-anthropic is the
+# LangChain wrapper used by .with_structured_output()
+anthropic>=0.40.0
+langchain-anthropic>=0.3.0
+
+# Vector store — Chroma RAG (Knowledge Retriever)
+# Run `python ingest_knowledge.py` once to build the vector store.
+langchain-community>=0.2.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.3.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0   # default embedding provider (free, local, no API key)
+langchain-huggingface>=0.1.0   # modern wrapper for sentence-transformers in LangChain
+
+# Optional: OpenAI embeddings — set EMBEDDING_PROVIDER=openai in .env
+# langchain-openai>=0.1.0
+
+# Observability (optional — set LANGCHAIN_API_KEY to enable LangSmith tracing)
+# langsmith>=0.1.0
+
+# Web UI
+streamlit>=1.35.0
+
+# API layer (optional — only needed if serving over HTTP)
+# fastapi>=0.111.0
+# uvicorn>=0.30.0

@@ -1,0 +1,28 @@
+# ── Secrets — NEVER commit these ──────────────────────────────────────
+.env
+
+# ── Python cache ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Generated artifacts (regenerate with train_model.py / ingest_knowledge.py)
+models/
+chroma_db/
+
+# ── HuggingFace model cache ─────────────────────────────────────────────
+.cache/
+
+# ── IDE / OS ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db

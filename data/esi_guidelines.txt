@@ -1,0 +1,82 @@
+Emergency Triage Knowledge Base — ESI v4 Clinical Protocols
+============================================================
+This file is the source corpus for the RAG knowledge retriever.
+Run ingest_knowledge.py to chunk, embed, and store it in Chroma.
+
+=== PROTO_CARDIAC_CHEST_PAIN ===
+Source: ESI_v4
+Source-Tier: 1
+Guideline-Year: 2022
+Title: Chest Pain — Possible Cardiac Aetiology
+Emergency-Indicators: acute_coronary_syndrome_pattern, cardiac_arrhythmia_possible, haemodynamic_compromise_risk
+Contraindicated-Patterns:
+---
+Adults presenting with chest pain of sudden onset, particularly with radiation to the left arm or jaw, diaphoresis, nausea, or concurrent dyspnea, should be classified ESI-1 or ESI-2. Acute coronary syndrome cannot be excluded without a 12-lead ECG and serial troponin measurements. Do not delay emergency transport awaiting a definitive diagnosis.
+
+Chest pain of sudden onset (seconds to minutes) is a high-risk presentation. Typical features of acute coronary syndrome include: pressure, squeezing, or heaviness in the chest; radiation to the left arm, jaw, or back; associated diaphoresis, nausea, and dyspnea. Atypical presentations occur particularly in women, elderly patients, and diabetics, and may present without classic chest pain.
+
+Palpitations combined with chest pain should raise concern for cardiac arrhythmia including ventricular fibrillation and supraventricular tachycardia. Any episode of syncope or near-syncope in the context of palpitations warrants immediate ECG monitoring.
+
+Haemodynamic compromise signs — pallor, cold diaphoresis, altered consciousness, and hypotension — in conjunction with chest pain suggest cardiogenic shock and require immediate intervention. Do not allow the patient to walk. Lay them flat or in the recovery position if they feel faint.
+
+For all patients with suspected cardiac chest pain: continuous cardiac monitoring, IV access, oxygen if SpO2 is below 94%, aspirin 300 mg if not contraindicated, and urgent ECG within 10 minutes of arrival. Serial troponin at 0 and 3 hours is mandatory before discharge.
+
+=== PROTO_RESPIRATORY_DISTRESS ===
+Source: WHO_Emergency_Guidelines_2023
+Source-Tier: 1
+Guideline-Year: 2023
+Title: Acute Respiratory Distress — Dyspnea and Hypoxia
+Emergency-Indicators: acute_respiratory_failure_risk, pulmonary_embolism_pattern, tension_pneumothorax_possible, acute_severe_asthma_pattern
+Contraindicated-Patterns:
+---
+Acute dyspnea with SpO2 below 94%, respiratory rate above 20 breaths per minute, or use of accessory muscles warrants immediate assessment. The differential diagnosis includes tension pneumothorax, pulmonary embolism, acute severe asthma, and acute pulmonary oedema. Sit the patient upright if this eases breathing. Do not administer supplemental oxygen without monitoring.
+
+Sudden onset difficulty breathing or shortness of breath with oxygen saturation below 90% is a medical emergency. The patient may describe not being able to get enough air, feeling like they are suffocating or choking, or being unable to catch their breath. These are all indicators of significant respiratory compromise.
+
+Pulmonary embolism should be considered in any patient with unexplained acute dyspnea, particularly with pleuritic chest pain, recent immobility, or risk factors such as recent surgery, cancer, or known deep vein thrombosis. D-dimer and CT pulmonary angiography are the primary investigation tools.
+
+Tension pneumothorax presents with severe dyspnea, absent breath sounds on one side, tracheal deviation, and haemodynamic instability. This is a clinical diagnosis requiring immediate needle decompression before imaging.
+
+Acute severe asthma is characterised by inability to complete sentences, silent chest on auscultation, SpO2 below 92%, and peak flow below 33% predicted. These patients require immediate bronchodilator therapy and may require mechanical ventilation.
+
+Respiratory distress with altered mental status, cyanosis, or haemodynamic instability must be treated as respiratory failure until proven otherwise. Position upright, apply high-flow oxygen, obtain IV access, and prepare for possible intubation.
+
+=== PROTO_NEUROLOGICAL_EMERGENCY ===
+Source: ESI_v4
+Source-Tier: 1
+Guideline-Year: 2022
+Title: Neurological Emergency — Stroke and Altered Consciousness
+Emergency-Indicators: acute_stroke_pattern, transient_ischaemic_attack_possible, raised_intracranial_pressure_possible, todd_paresis_possible
+Contraindicated-Patterns: do_not_give_food_or_drink_if_stroke_suspected
+---
+Sudden onset of facial droop, unilateral arm or leg weakness, speech difficulty, or vision changes (FAST criteria: Face, Arm, Speech, Time) requires immediate emergency response. Time-to-reperfusion is the primary determinant of outcome in ischaemic stroke. The thrombolysis window is 4.5 hours from onset; mechanical thrombectomy may extend this window to 24 hours in selected cases.
+
+Syncope with a focal neurological deficit should be managed as ESI-1 until proven otherwise. Unexplained loss of consciousness associated with tongue biting, incontinence, or post-ictal confusion suggests seizure, but cardiac causes must be excluded.
+
+Altered mental status, confusion, or reduced level of consciousness may represent stroke, intracranial haemorrhage, hypoglycaemia, septic encephalopathy, drug toxicity, or hypertensive emergency. Check blood glucose immediately in any confused patient. Do not assume psychiatric cause without excluding organic pathology.
+
+Sudden severe headache described as the worst of the patient's life ("thunderclap headache") is a subarachnoid haemorrhage until proven otherwise. These patients require urgent CT head and, if normal, lumbar puncture.
+
+For all suspected stroke: nil by mouth, urgent CT head without contrast, blood glucose check, 12-lead ECG, full blood count, coagulation screen, and immediate neurology notification. Do not give aspirin until haemorrhagic stroke is excluded by CT.
+
+Slurred speech, sudden difficulty speaking or understanding speech (dysarthria or aphasia), facial droop, arm drift, or leg weakness in isolation or combination should trigger immediate stroke protocol activation.
+
+=== PROTO_MINOR_TRAUMA ===
+Source: ESI_v4
+Source-Tier: 1
+Guideline-Year: 2022
+Title: Minor Trauma and Low-Acuity Presentations
+Emergency-Indicators: low_acuity_presentation
+Contraindicated-Patterns:
+---
+Patients with isolated minor injuries — superficial lacerations, contusions, soft-tissue sprains — without haemodynamic compromise, neurological involvement, or significant mechanism of injury may be triaged ESI-4 or ESI-5. Reassess if pain escalates, swelling worsens, or function deteriorates.
+
+Puncture wounds, animal bites, and open fractures should not be classified as minor without clinical assessment. Puncture wounds may require tetanus prophylaxis and antibiotic consideration. Animal bites require wound irrigation and assessment for rabies risk.
+
+Sprains and strains can be assessed using the Ottawa Ankle and Knee Rules to guide imaging decisions. Most soft-tissue injuries are managed with RICE protocol: Rest, Ice, Compression, Elevation. Patients with intact neurovascular status and no bony tenderness on Ottawa criteria can be safely discharged with analgesia and advice.
+
+Small lacerations under 2 cm in low-tension areas may be managed with wound closure strips or tissue adhesive. Lacerations involving the face, hands, or over joints, or those with tendon or bone exposure, require specialist assessment.
+
+Rashes without systemic features, mild urticaria without angioedema or anaphylaxis, and minor skin infections are suitable for ESI-4 or ESI-5 triage. Monitor for signs of anaphylaxis: airway swelling, stridor, hypotension, widespread urticaria with systemic symptoms.
+
+Minor head injuries with no loss of consciousness, no amnesia, no vomiting, and no focal neurology in patients without anticoagulation can be assessed using the Canadian CT Head Rule to guide CT decision-making. Patient should not drive home alone.
